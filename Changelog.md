@@ -10,6 +10,7 @@ This file tracks changes to the project.  When upgrading, you should review any 
 
 - Removed dependency on Google fonts
 - Updated "Upload from your terminal" path to be dynamic
+- Arbitrary parameters in the `minio` config are now passed through to the constructor, allowing you to setup remote S3 / Minio buckets and use SSL.
 
 ###### MINOR
 
