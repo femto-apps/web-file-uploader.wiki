@@ -2,6 +2,10 @@ This file tracks changes to the project.  When upgrading, you should review any 
 
 #### 09/11/2020
 
+###### BREAKING
+
+- If virus scanning is enabled and an item has not been scanned yet, we will now block access.  An interstitial is displayed which allows this to be overriden with `?overrideVirusCheck=true`
+
 ###### INFORMATION
 
 - Removed dependency on Google fonts
